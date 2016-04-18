@@ -66,3 +66,13 @@ new WRM_EDD(
 	)
 );
 ```
+
+## The Bridge Plugin
+
+In order for your EDD shop to be able to listen to the discount codes requests, you must install a tiny plugin that will listen to incoming requests and create discount codes when needed.
+
+Copy the file `wp-review-me/samples/plugin-edd.php` and place it on your EDD shop server, at the root of your plugins directory (most likely in `wp-content/plugins`).
+
+Then head over to your admin and click *Plugins*. You should see a plugin called *WP Review Me EDD Bridge*. Activate it and you're done.
+
+![WP Review Me EDD Bridge](http://i.imgur.com/o5tPSGn.png)
