@@ -17,3 +17,8 @@ new WRM_WordPress( array( 'type' => 'plugin', 'slug' => 'awesome-support' ) );
 ```
 
 That's it. In 10 days (default value) after installation, the plugin will ask the user to leave a review.
+
+## Integrations
+
+- [WordPress](https://github.com/julien731/WP-Review-Me/wiki/Integration:-WordPress)
+- [Easy Digital Downloads](https://github.com/julien731/WP-Review-Me/wiki/Integration:-EDD)
