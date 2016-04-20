@@ -13,7 +13,7 @@ In this example, I will create a review action for one of my plugins called [Awe
 The plugin slug on WordPress.org is `awesome-support`, so this is how I will instantiate the class:
 
 ```
-new WRM_WordPress( array( 'type' => 'plugin', 'slug' => 'awesome-support' ) );
+new WP_Review_Me( array( 'type' => 'plugin', 'slug' => 'awesome-support' ) );
 ```
 
 That's it. In 10 days (default value) after installation, the plugin will ask the user to leave a review.
@@ -37,7 +37,7 @@ The `WRM_WordPress` class, and most extended classes, take a few optional parame
 #### Example
 
 ```
-new WRM_WordPress( array(
+new WP_Review_Me( array(
 	'days_after' => 15,
 	'type'       => 'plugin',
 	'slug'       => 'awesome-support',
@@ -46,8 +46,3 @@ new WRM_WordPress( array(
 	'link_label' => 'Click here to review'
 ) );
 ```
-
-## Integrations
-
-- [WordPress](https://github.com/julien731/WP-Review-Me/wiki/Integration:-WordPress)
-- [Easy Digital Downloads](https://github.com/julien731/WP-Review-Me/wiki/Integration:-EDD)
